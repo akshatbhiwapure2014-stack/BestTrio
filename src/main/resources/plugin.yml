@@ -1,0 +1,18 @@
+name: BestTrio
+version: 1.0.0
+main: com.besttrio.BestTrio
+api-version: '1.21'
+author: BestTrio
+description: OP Armour SMP plugin
+commands:
+  besttrio:
+    description: BestTrio administration
+    usage: /BestTrio help
+    permission: besttrio.admin
+permissions:
+  besttrio.admin: {default: op}
+  besttrio.give: {default: op}
+  besttrio.border: {default: op}
+  besttrio.grace: {default: op}
+  besttrio.armours.start: {default: op}
+  besttrio.armours.stop: {default: op}

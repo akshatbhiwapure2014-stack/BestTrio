@@ -1,0 +1,24 @@
+smp:
+  final-border-size: 500
+  border-expand-seconds: 120
+grace:
+  allowed-minutes: [5, 10, 15, 30]
+rgb:
+  enabled: true
+  update-ticks: 4
+  particle-count: 2
+  visibility-range: 24
+orbital:
+  warning-seconds: 3
+  area-chunks: 8
+  tnt-count: 48
+  spawn-interval-ticks: 3
+  spawn-height: 45
+  explosion-power: 4.0
+  block-damage: true
+  max-active-tnt: 64
+flight:
+  duration-seconds: 300
+  cooldown-seconds: 600
+abilities:
+  orbital-cooldown-seconds: 600
